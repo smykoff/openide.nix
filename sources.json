@@ -1,15 +1,15 @@
 {
-  "version": "263.7307.200.4",
+  "version": "263.7307.200.5",
   "aarch64-linux": {
-    "url": "https://download.openide.ru/263.7307.200.4/openIDE-263.7307.200.4-aarch64.tar.gz",
-    "hash": "sha256-opAcR+A7q7PAMF40Ljfc05NwU4kcORldRHwEmDP0SJg="
+    "url": "https://download.openide.ru/263.7307.200.5/openIDE-263.7307.200.5-aarch64.tar.gz",
+    "hash": "sha256-PQm7Efta/pcFl+fpnkmiRWT2bBFuQyjDUHXTqWjLqOs="
   },
   "x86_64-linux": {
-    "url": "https://download.openide.ru/263.7307.200.4/openIDE-263.7307.200.4.tar.gz",
-    "hash": "sha256-XRcPbor5loqlwzLT+i/A1M1MfxY/EGuITXcoGORRyn4="
+    "url": "https://download.openide.ru/263.7307.200.5/openIDE-263.7307.200.5.tar.gz",
+    "hash": "sha256-oL6xcNcIpeGsDVNP2PtFlrws6cUa1lmbhk3etguvwt8="
   },
   "aarch64-darwin": {
-    "url": "https://download.openide.ru/263.7307.200.4/openIDE-263.7307.200.4-aarch64.dmg",
-    "hash": "sha256-MB3IPgN1G524AWznLj6wzhpQoGz7eGw1I5h0YZ5TLq8="
+    "url": "https://download.openide.ru/263.7307.200.5/openIDE-263.7307.200.5-aarch64.dmg",
+    "hash": "sha256-NFKBYz3DQU6svqupj5CzzBnYNLVlphciSNI2BbJfQXM="
   }
 }
